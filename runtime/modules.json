@@ -1,0 +1,1 @@
+["pydantic", "sqlalchemy", "anyio", "idna", "hashlib", "ssl"]
