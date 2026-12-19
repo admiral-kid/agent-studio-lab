@@ -65,6 +65,8 @@ function persist() {
 }
 async function asset(name) {
   const res = await fetch(new URL(name, root), {
+    // The UI and the bundled Python API must agree across Pages releases.
+    cache: "no-cache",
     credentials: "omit",
     redirect: "error",
   });
